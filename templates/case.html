@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Case File #2847 — Murder at the Resort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="case-page">
+
+  <div class="noise-overlay"></div>
+  <div class="vignette"></div>
+
+  <!-- TOP NAV BAR -->
+  <nav class="case-nav">
+    <a href="/" class="nav-back">← BACK TO BRIEFING</a>
+    <div class="nav-title">CASE FILE #2847</div>
+    <div class="nav-status">🔴 ACTIVE INVESTIGATION</div>
+  </nav>
+
+  <!-- MISSION BRIEFING BANNER -->
+  <section class="mission-banner">
+    <div class="banner-inner">
+      <div class="banner-icon">📋</div>
+      <div class="banner-text">
+        <h2 class="banner-title">MISSION BRIEFING</h2>
+        <p>A murder has occurred at a high-end vacation resort. Your job: determine who did it based on all the clues and testimonies gathered.</p>
+        <p class="banner-warning">⚠ Each suspect brought <strong>1 weapon</strong>, was at <strong>1 location</strong>, and had <strong>1 motive</strong>. Exactly <strong>one testimony is false</strong> — the liar is the killer.</p>
+        <p class="flag-format">🚩 Flag Format: <code>SECURINETSEPS{suspect-name_weapon-name_location-name_motive-name}</code></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABS NAVIGATION -->
+  <div class="tabs-wrapper">
+    <div class="tabs-container">
+      <button class="tab-btn active" data-tab="suspects">👤 Suspects</button>
+      <button class="tab-btn" data-tab="weapons">⚔️ Weapons</button>
+      <button class="tab-btn" data-tab="locations">📍 Locations</button>
+      <button class="tab-btn" data-tab="motives">💡 Motives</button>
+      <button class="tab-btn" data-tab="evidence">🔍 Evidence</button>
+      <button class="tab-btn" data-tab="testimonies">🗣️ Testimonies</button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="case-main">
+
+    <!-- SUSPECTS TAB -->
+    <section class="tab-content active" id="tab-suspects">
+      <h2 class="section-heading"><span>👤</span> SUSPECTS</h2>
+      <div class="cards-grid">
+
+        <div class="card suspect-card">
+          <div class="card-header">
+            <span class="card-emoji">👨‍⚕️</span>
+            <div>
+              <div class="card-name">Dr. Schulz</div>
+              <div class="card-badge">Medical Professional</div>
+            </div>
+          </div>
+          <p class="card-desc">One of the best doctors in the country. But some say he was involved in shady underworld dealings.</p>
+          <div class="card-traits">
+            <span class="trait">♊ Gemini</span>
+            <span class="trait">✋ Right-handed</span>
+            <span class="trait">📏 184 cm</span>
+            <span class="trait">👱 Blonde hair</span>
+            <span class="trait">👁️ Grey eyes</span>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="card-header">
+            <span class="card-emoji">👳</span>
+            <div>
+              <div class="card-name">Sheikh Fadhel</div>
+              <div class="card-badge">Convert — Former Christian</div>
+            </div>
+          </div>
+          <p class="card-desc">His name was Christian before he converted to Islam. Ironically he still has anger issues.</p>
+          <div class="card-traits">
+            <span class="trait">♈ Aries</span>
+            <span class="trait">🤚 Left-handed</span>
+            <span class="trait">📏 188 cm</span>
+            <span class="trait">🦲 No hair</span>
+            <span class="trait">👁️ Brown eyes</span>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="card-header">
+            <span class="card-emoji">👮</span>
+            <div>
+              <div class="card-name">Officer Brad</div>
+              <div class="card-badge">Ex-Police Officer</div>
+            </div>
+          </div>
+          <p class="card-desc">A former police officer fired for excessive use of force. He claims it was a misunderstanding.</p>
+          <div class="card-traits">
+            <span class="trait">♒ Aquarius</span>
+            <span class="trait">✋ Right-handed</span>
+            <span class="trait">📏 183 cm</span>
+            <span class="trait">🩶 Grey hair</span>
+            <span class="trait">👁️ Green eyes</span>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="card-header">
+            <span class="card-emoji">👩‍⚖️</span>
+            <div>
+              <div class="card-name">Judge Pine</div>
+              <div class="card-badge">Respected Judiciary</div>
+            </div>
+          </div>
+          <p class="card-desc">A respected judge known for her strict rulings, but some say she has a dark past she's trying to hide.</p>
+          <div class="card-traits">
+            <span class="trait">♐ Sagittarius</span>
+            <span class="trait">🤚 Left-handed</span>
+            <span class="trait">📏 170 cm</span>
+            <span class="trait">🖤 Black hair</span>
+            <span class="trait">👁️ Green eyes</span>
+          </div>
+        </div>
+
+        <div class="card suspect-card">
+          <div class="card-header">
+            <span class="card-emoji">☭</span>
+            <div>
+              <div class="card-name">Comrade Hannibal</div>
+              <div class="card-badge">Political Activist</div>
+            </div>
+          </div>
+          <p class="card-desc">A former political activist arrested for protesting the government. He claims it was a setup by capitalists.</p>
+          <div class="card-traits">
+            <span class="trait">♈ Aries</span>
+            <span class="trait">🤚 Left-handed</span>
+            <span class="trait">📏 183 cm</span>
+            <span class="trait">🟤 Brown hair</span>
+            <span class="trait">👁️ Black eyes</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WEAPONS TAB -->
+    <section class="tab-content" id="tab-weapons">
+      <h2 class="section-heading"><span>⚔️</span> WEAPONS</h2>
+      <div class="cards-grid">
+
+        <div class="card weapon-card">
+          <div class="card-header">
+            <span class="card-emoji">🪡</span>
+            <div>
+              <div class="card-name">Poisoned Needle</div>
+              <div class="card-badge">Covert Instrument</div>
+            </div>
+          </div>
+          <p class="card-desc">This tiny needle can be easily hidden in a pocket or bag, delivering a deadly dose of poison with a single prick.</p>
+          <div class="card-traits">
+            <span class="trait trait-weight light">⚖️ Light Weight</span>
+            <span class="trait">🧪 Chemicals & Metal</span>
+          </div>
+        </div>
+
+        <div class="card weapon-card">
+          <div class="card-header">
+            <span class="card-emoji">⚾</span>
+            <div>
+              <div class="card-name">Baseball Bat</div>
+              <div class="card-badge">Signed by Babe Ruth</div>
+            </div>
+          </div>
+          <p class="card-desc">Signed by Babe Ruth — which says something about the way it was meant to be held.</p>
+          <div class="card-traits">
+            <span class="trait trait-weight heavy">⚖️ Heavy Weight</span>
+            <span class="trait">🔩 Aluminum</span>
+          </div>
+        </div>
+
+        <div class="card weapon-card">
+          <div class="card-header">
+            <span class="card-emoji">🐕</span>
+            <div>
+              <div class="card-name">Trained German Shepherd</div>
+              <div class="card-badge">Living Weapon</div>
+            </div>
+          </div>
+          <p class="card-desc">He protec, He attac, but most importantly he always fights back.</p>
+          <div class="card-traits">
+            <span class="trait trait-weight heavy">⚖️ Heavy Weight</span>
+            <span class="trait">🦴 Flesh & Bones</span>
+          </div>
+        </div>
+
+        <div class="card weapon-card">
+          <div class="card-header">
+            <span class="card-emoji">⚗️</span>
+            <div>
+              <div class="card-name">Base Solution</div>
+              <div class="card-badge">Chemical Agent</div>
+            </div>
+          </div>
+          <p class="card-desc">One droplet on your skin and it melts through like a knife through butter. pH over 7.</p>
+          <div class="card-traits">
+            <span class="trait trait-weight medium">⚖️ Medium Weight</span>
+            <span class="trait">🧪 Glass & pH &gt; 7</span>
+          </div>
+        </div>
+
+        <div class="card weapon-card">
+          <div class="card-header">
+            <span class="card-emoji">💧</span>
+            <div>
+              <div class="card-name">Bottle of Distilled Water</div>
+              <div class="card-badge">Deceptively Innocent</div>
+            </div>
+          </div>
+          <p class="card-desc">Pure H₂O. Dangerous if misused — especially if the glass shatters. Watch those shards.</p>
+          <div class="card-traits">
+            <span class="trait trait-weight medium">⚖️ Medium Weight</span>
+            <span class="trait">🔬 Glass & Water</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LOCATIONS TAB -->
+    <section class="tab-content" id="tab-locations">
+      <h2 class="section-heading"><span>📍</span> LOCATIONS</h2>
+      <div class="cards-grid">
+
+        <div class="card location-card">
+          <div class="card-header">
+            <span class="card-emoji">📦</span>
+            <div>
+              <div class="card-name">The Storage Unit</div>
+              <div class="card-badge indoor-badge">Indoors</div>
+            </div>
+          </div>
+          <p class="card-desc">It's so dusty inside that the dust itself could choke someone if they step inside.</p>
+        </div>
+
+        <div class="card location-card">
+          <div class="card-header">
+            <span class="card-emoji">🏊</span>
+            <div>
+              <div class="card-name">The Pool</div>
+              <div class="card-badge outdoor-badge">Outdoors</div>
+            </div>
+          </div>
+          <p class="card-desc">A large outdoor pool with crystal clear water, surrounded by palm trees and lounge chairs. Everything is wet here.</p>
+        </div>
+
+        <div class="card location-card">
+          <div class="card-header">
+            <span class="card-emoji">🛏️</span>
+            <div>
+              <div class="card-name">The Eastern Side Suite</div>
+              <div class="card-badge indoor-badge">Indoors</div>
+            </div>
+          </div>
+          <p class="card-desc">A luxurious suite with a stunning view of the ocean. The <strong>only location</strong> that receives sunrise light.</p>
+        </div>
+
+        <div class="card location-card">
+          <div class="card-header">
+            <span class="card-emoji">🎬</span>
+            <div>
+              <div class="card-name">The Cinema</div>
+              <div class="card-badge indoor-badge">Indoors</div>
+            </div>
+          </div>
+          <p class="card-desc">Where everyone gathers to watch movies on expensive <strong>purple velvet seats</strong>.</p>
+        </div>
+
+        <div class="card location-card">
+          <div class="card-header">
+            <span class="card-emoji">🛎️</span>
+            <div>
+              <div class="card-name">The Reception Desk</div>
+              <div class="card-badge indoor-badge">Indoors</div>
+            </div>
+          </div>
+          <p class="card-desc">The front desk of the resort where guests check in and out. The staff is always busy here.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MOTIVES TAB -->
+    <section class="tab-content" id="tab-motives">
+      <h2 class="section-heading"><span>💡</span> MOTIVES</h2>
+      <div class="cards-grid">
+
+        <div class="card motive-card">
+          <div class="card-header">
+            <span class="card-emoji">🎯</span>
+            <div>
+              <div class="card-name">To Eliminate a Spy</div>
+            </div>
+          </div>
+          <p class="card-desc">A calculated, premeditated act to remove someone permanently from the equation.</p>
+        </div>
+
+        <div class="card motive-card">
+          <div class="card-header">
+            <span class="card-emoji">🔪</span>
+            <div>
+              <div class="card-name">To See What It Felt Like to Kill</div>
+            </div>
+          </div>
+          <p class="card-desc">Super dark motive, but it is what it is.</p>
+        </div>
+
+        <div class="card motive-card">
+          <div class="card-header">
+            <span class="card-emoji">⚔️</span>
+            <div>
+              <div class="card-name">To Take Revenge</div>
+            </div>
+          </div>
+          <p class="card-desc">Settling a personal score, seeking retribution for past wrongs against a family member.</p>
+        </div>
+
+        <div class="card motive-card">
+          <div class="card-header">
+            <span class="card-emoji">💔</span>
+            <div>
+              <div class="card-name">To Hide an Affair</div>
+            </div>
+          </div>
+          <p class="card-desc">Protecting a secret relationship from being exposed to the world.</p>
+        </div>
+
+        <div class="card motive-card">
+          <div class="card-header">
+            <span class="card-emoji">✊</span>
+            <div>
+              <div class="card-name">To Fight for a Revolution</div>
+            </div>
+          </div>
+          <p class="card-desc">A passionate, ideological drive to overthrow an existing system or authority.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EVIDENCE TAB -->
+    <section class="tab-content" id="tab-evidence">
+      <h2 class="section-heading"><span>🔍</span> EVIDENCE &amp; CLUES</h2>
+      <div class="evidence-list">
+
+        <div class="clue-item">
+          <div class="clue-number">01</div>
+          <div class="clue-body">
+            <div class="clue-source">🕵️ Red Hand Brotherhood — Encrypted Message</div>
+            <div class="clue-text encrypted">"Rf Gqvizn pfcuvh o hfowbsr usfaob gvsdofr ."</div>
+            <div class="clue-hint">⚠ This message has been encoded. Can you crack it?</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">02</div>
+          <div class="clue-body">
+            <div class="clue-text">A <strong>light weight weapon</strong> was seen next to a <strong>purple velvet seat</strong>.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">03</div>
+          <div class="clue-body">
+            <div class="clue-text">Either a <strong>heavy weight weapon</strong> was used to hide an affair — OR — the person who wanted to <strong>take revenge</strong> was at <strong>the pool</strong>.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">04</div>
+          <div class="clue-body">
+            <div class="clue-text"><strong>Sheikh Fadhel</strong> was not seen at the cinema.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">05</div>
+          <div class="clue-body">
+            <div class="clue-text"><strong>Judge Pine</strong> wanted to hide an affair.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">06</div>
+          <div class="clue-body">
+            <div class="clue-text">The person who wanted to <strong>eliminate a spy</strong> had a <strong>pH of 12</strong> on their clothes.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">07</div>
+          <div class="clue-body">
+            <div class="clue-text"><strong>Green eyes</strong> were reflected in sunlight at <strong>6:00 AM</strong> — the exact time of sunrise.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">08</div>
+          <div class="clue-body">
+            <div class="clue-text">It was <strong>not permitted</strong> to bring dogs to the pool area.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">09</div>
+          <div class="clue-body">
+            <div class="clue-text"><strong>Comrade Hannibal</strong> wanted to <strong>take revenge</strong>.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">10</div>
+          <div class="clue-body">
+            <div class="clue-text">The person who brought a <strong>poisoned needle</strong> was born on the <strong>10th of December</strong>.</div>
+          </div>
+        </div>
+
+        <div class="clue-item">
+          <div class="clue-number">11</div>
+          <div class="clue-body">
+            <div class="clue-text">A <strong>baseball bat</strong> was used to <strong>fight for a revolution</strong>.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIES TAB -->
+    <section class="tab-content" id="tab-testimonies">
+      <h2 class="section-heading"><span>🗣️</span> WITNESS TESTIMONIES</h2>
+      <div class="testimony-warning">
+        ⚠ Exactly <strong>ONE</strong> testimony is false. The liar is the murderer.
+      </div>
+      <div class="testimonies-list">
+
+        <div class="testimony-item">
+          <div class="testimony-number">#1</div>
+          <div class="testimony-body">
+            <div class="testimony-speaker">👨‍⚕️ Dr. Schulz</div>
+            <div class="testimony-quote">"Sheikh Fadhel wanted to fight for the revolution."</div>
+          </div>
+          <div class="testimony-status" id="t1-status"></div>
+        </div>
+
+        <div class="testimony-item">
+          <div class="testimony-number">#2</div>
+          <div class="testimony-body">
+            <div class="testimony-speaker">👳 Sheikh Fadhel</div>
+            <div class="testimony-quote">"I swear I wasn't in the cinema."</div>
+          </div>
+          <div class="testimony-status" id="t2-status"></div>
+        </div>
+
+        <div class="testimony-item">
+          <div class="testimony-number">#3</div>
+          <div class="testimony-body">
+            <div class="testimony-speaker">👮 Officer Brad</div>
+            <div class="testimony-quote">"Sheikh Fadhel wasn't in the reception desk."</div>
+          </div>
+          <div class="testimony-status" id="t3-status"></div>
+        </div>
+
+        <div class="testimony-item">
+          <div class="testimony-number">#4</div>
+          <div class="testimony-body">
+            <div class="testimony-speaker">👩‍⚖️ Judge Pine</div>
+            <div class="testimony-quote">"I was in the cinema."</div>
+          </div>
+          <div class="testimony-status" id="t4-status"></div>
+        </div>
+
+        <div class="testimony-item">
+          <div class="testimony-number">#5</div>
+          <div class="testimony-body">
+            <div class="testimony-speaker">☭ Comrade Hannibal</div>
+            <div class="testimony-quote">"I never set foot in the storage unit."</div>
+          </div>
+          <div class="testimony-status" id="t5-status"></div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FLAG SUBMISSION SECTION -->
+  <section class="submit-section">
+    <div class="submit-inner">
+      <div class="submit-icon">🚩</div>
+      <h3 class="submit-title">SUBMIT YOUR FLAG</h3>
+      <p class="submit-hint">Format: <code>SECURINETSEPS{suspect-name_weapon-name_location-name_motive-name}</code></p>
+      <div class="submit-form">
+        <input type="text" id="flag-input" class="flag-input" placeholder="SECURINETSEPS{...}" autocomplete="off" spellcheck="false"/>
+        <button class="submit-btn" id="submit-btn">
+          <span>SUBMIT</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+      <div class="submit-feedback" id="submit-feedback"></div>
+    </div>
+  </section>
+
+  <!-- NOTES PANEL -->
+  <div class="notes-toggle" id="notes-toggle" title="Detective Notes">📝</div>
+  <div class="notes-panel" id="notes-panel">
+    <div class="notes-header">
+      <span>🔍 Detective Notes</span>
+      <button class="notes-close" id="notes-close">✕</button>
+    </div>
+    <textarea class="notes-area" id="notes-area" placeholder="Write your deductions here... (saved locally)"></textarea>
+    <button class="notes-clear" id="notes-clear">Clear Notes</button>
+  </div>
+
+  <script src="/static/js/case.js"></script>
+</body>
+</html>
