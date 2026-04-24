@@ -1,5 +1,5 @@
 // Ambient floating particles for landing page
-(function () {
+/**(function () {
   const container = document.getElementById("particles");
   if (!container) return;
 
@@ -19,4 +19,4 @@
     `;
     container.appendChild(p);
   }
-})();
+})();*/
